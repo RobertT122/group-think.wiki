@@ -25,5 +25,5 @@
     sessionErrors: ['Incorrect username/password combination'],
     postErrors: ['Question needs to be between 15 and 100 characters']
   },
-  session: session: { isAuthenticated: true, user: { id: 7, email: 'guest@gmail.com', ... } }
+  session: { isAuthenticated: true, user: { id: 7, email: 'guest@gmail.com', ... } }
 }
