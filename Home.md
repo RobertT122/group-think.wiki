@@ -5,4 +5,4 @@ The app allows you to ask a "Yes" or "No" questions to other users and get infor
 
 * [Features and MVPs](https://github.com/RobertT122/group-think/wiki/Features-and-MVPs)
 * [Technologies and Challenges](https://github.com/RobertT122/group-think/wiki/Technologies-and-Challenges)
-* [Group Members]
+* [Group Members](https://github.com/RobertT122/group-think/wiki/Group-Members)
